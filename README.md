@@ -12,7 +12,9 @@ Telecom company loses ~26% of customers; goal is to predict churners and target 
 ## Results
 | Model | ROC-AUC | Recall | Precision | F1 |
 |---|---|---|---|---|
-(paste table)
+LogReg	0.845	0.795	0.524	0.632
+RandomForest	0.825	0.568	0.598	0.582
+XGBoost	0.819	0.564	0.588	0.576
 
 **Business impact:** At threshold 0.XX, catches X% of churners, est. $Y profit per 1,400 customers
 (assumes CLV $500, offer cost $50, 30% save rate).
