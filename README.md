@@ -1,1 +1,37 @@
-# customer-churn-prediction
+# 📉 Customer Churn Prediction
+
+**Live demo:** <your streamlit link>
+
+## Problem
+Telecom company loses ~26% of customers; goal is to predict churners and target retention spend.
+
+## Key findings
+- Month-to-month contracts churn at X% vs Y% for two-year
+- (add 3-4 more with numbers)
+
+## Results
+| Model | ROC-AUC | Recall | Precision | F1 |
+|---|---|---|---|---|
+(paste table)
+
+**Business impact:** At threshold 0.XX, catches X% of churners, est. $Y profit per 1,400 customers
+(assumes CLV $500, offer cost $50, 30% save rate).
+
+## Screenshots
+![eval](images/evaluation.png) ![shap](images/shap_summary.png)
+
+## Tech stack
+Python, Pandas, Scikit-learn, XGBoost, imbalanced-learn (SMOTE), SHAP, Streamlit
+
+## Workflow
+Data cleaning → EDA → Feature engineering → Pipeline + SMOTE → Model comparison →
+Tuning → Evaluation → SHAP → Threshold optimization → Streamlit deployment
+
+## Run locally
+pip install -r requirements.txt
+streamlit run app.py
+
+## Limitations & next steps
+- Static dataset, needs drift monitoring
+- Correlation ≠ causation, so validate offers via A/B test
+- Next: uplift modeling, survival analysis, MLflow tracking
