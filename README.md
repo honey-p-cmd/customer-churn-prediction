@@ -1,6 +1,6 @@
 # 📉 Customer Churn Prediction
 
-**Live demo:** <your streamlit link>
+**Live demo:** <your https://customer-churn-prediction-ee4ftuf4ujjez8hwn4cjzb.streamlit.app/>
 
 ## Problem
 Telecom company loses ~26% of customers; goal is to predict churners and target retention spend.
